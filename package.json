@@ -11,7 +11,7 @@
     "pack": "noyau-plugin pack"
   },
   "devDependencies": {
-    "@noyau/plugin-sdk": "github:getnoyau/noyau-plugin-sdk#748646cdb8dd3aed60bec809710f6d3722eecc24",
+    "@noyau/plugin-sdk": "github:getnoyau/noyau-plugin-sdk#v0.3.0",
     "esbuild": "^0.25.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
