@@ -17,7 +17,7 @@ Groceries plugin for [Noyau](https://github.com/getnoyau): weekly menus, a shopp
 | Permission | Why |
 | --- | --- |
 | `storage:shared`, `storage:large` | Household lists, imported recipes and the price book are kept for the whole instance (households span accounts) |
-| `network:*`, store hosts | Open Prices API, store leaflets, social posts of recipe links; product links open only on the stores' own sites |
+| `network:*` | Open Prices API, store leaflets, social posts of recipe links; product links open only on the stores' own sites |
 | `web:read` | Store shelf pages and recipe pages, read by Noyau with robots.txt honoured and reads paced |
 | `web:capture` | E.Leclerc catalogue pages, whose prices only load inside the page; only the two catalogue API answers are kept |
 | `media:thumbnail` | Small pictures of catalogue products and imported recipes |
