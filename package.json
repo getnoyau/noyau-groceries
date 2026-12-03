@@ -1,0 +1,22 @@
+{
+  "name": "noyau-groceries",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "noyau-plugin validate",
+    "test": "node --test",
+    "pack": "noyau-plugin pack"
+  },
+  "devDependencies": {
+    "@noyau/plugin-sdk": "github:getnoyau/noyau-plugin-sdk#748646cdb8dd3aed60bec809710f6d3722eecc24",
+    "esbuild": "^0.25.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

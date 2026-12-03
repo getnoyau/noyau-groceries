@@ -1,0 +1,94 @@
+{
+  "manifestVersion": 1,
+  "id": "noyau-groceries",
+  "name": "Courses",
+  "version": "2.0.0",
+  "description": "Menus de la semaine, liste de courses partagée par le foyer, recettes importées et prix datés des magasins.",
+  "author": {
+    "name": "Noyau"
+  },
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/getnoyau/noyau-groceries",
+  "noyau": ">=0.288.0",
+  "availability": "members",
+  "icon": "icon.svg",
+  "categories": [
+    "maison"
+  ],
+  "permissions": [
+    "storage:shared",
+    "storage:large",
+    "network:*",
+    "network:*.carrefour.fr",
+    "network:*.leclercdrive.fr",
+    "network:*.e.leclerc",
+    "network:picnic.app",
+    "web:read",
+    "web:capture",
+    "media:thumbnail",
+    "media:video",
+    "ai:complete",
+    "schedules",
+    "devices",
+    "sharing",
+    "notifications"
+  ],
+  "server": "server.js",
+  "contributes": {
+    "views": [
+      {
+        "id": "groceries",
+        "title": "Courses",
+        "subtitle": "À cuisiner, à aimer, à économiser",
+        "icon": "basket",
+        "nav": "sidebar",
+        "kind": "frame",
+        "entry": "ui/index.html",
+        "aliases": [
+          "groceries"
+        ]
+      }
+    ],
+    "schedules": [
+      {
+        "id": "prices",
+        "every": "6h",
+        "title": "Prix des magasins"
+      },
+      {
+        "id": "imports",
+        "every": "15m",
+        "title": "Imports de recettes"
+      }
+    ],
+    "devices": {
+      "routes": [
+        "GET /",
+        "POST /sync"
+      ]
+    },
+    "offline": {
+      "views": [
+        "groceries"
+      ],
+      "routes": [
+        "/catalogues",
+        "/import-jobs"
+      ],
+      "collections": [
+        {
+          "name": "groceries",
+          "title": "Courses"
+        }
+      ]
+    },
+    "settings": [
+      {
+        "key": "postcodes",
+        "label": "Départements des magasins (ex. 75,92)",
+        "type": "text",
+        "default": ""
+      }
+    ]
+  }
+}
